@@ -1,0 +1,1 @@
+Gen-Splitter by MetallicGoat · BlockStorm fork · [GNU GPL v3.0](https://github.com/BlockStormHU/mc-gen-splitting-fork/blob/master/LICENCE.md) · [BlockStormHU/mc-gen-splitting-fork](https://github.com/BlockStormHU/mc-gen-splitting-fork)
